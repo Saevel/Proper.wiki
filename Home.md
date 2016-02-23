@@ -74,7 +74,7 @@ In this case, if there is no such property, None will be injected
 
 If the prv.zielony.proper.converters.auto._ import is present, you can directly inject into Option types.
 
-   val intOption:Option[Int] = %("property.name" @@ someBundle)  
+    val intOption:Option[Int] = %("property.name" @@ someBundle)  
 
 ## Injecting Eithers 
 
